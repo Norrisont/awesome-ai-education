@@ -77,6 +77,9 @@ AI is reshaping education — but resources are scattered, expensive, or require
 
 ---
 
+
+- **[Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent)** — An open-source tutor skill that builds study sessions from source materials and asks for confirmation before changing study settings.
+  > *Why it matters: Students and educators can inspect the action permissions and quoted source passages; own-material generation needs API keys and no US classroom outcomes are claimed.*
 ## 👩‍🏫 Tools for K-12 Teachers
 
 > AI that saves teachers time so they can focus on students, not paperwork.
